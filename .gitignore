@@ -1,0 +1,4 @@
+/cnv
+/codec
+*.test
+coverage.out

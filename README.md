@@ -2,6 +2,21 @@
 
 Простая CLI-утилита на Go 1.22+: Base64 encode/decode и вычисление NT-хеша (обычно называемого NTLM-хешем).
 
+## Установка (Linux/macOS)
+
+Требуется Go 1.22+. Установка без sudo в `~/.local/bin`:
+
+```sh
+git clone https://github.com/krolchonok/cnv.git
+cd cnv
+./install.sh
+printf '%s' 'password' | cnv ntlm
+```
+
+Если `~/.local/bin` отсутствует в PATH, скрипт покажет строку для добавления в конфигурацию оболочки. Сам скрипт настройки оболочки не изменяет.
+
+## Сборка и примеры
+
 ```sh
 go mod download
 go build -o cnv .
